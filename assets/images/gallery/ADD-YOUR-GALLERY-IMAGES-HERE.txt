@@ -1,0 +1,1 @@
+Add your existing gallery photographs to this folder. Keep the filenames referenced in assets/js/gallery-data.js, or update that data file to match your filenames. Use optimized WebP/JPEG images where possible. The project ZIP intentionally excludes your gallery image collection.
