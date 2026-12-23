@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#ffffff">
+<title>My account | Ceylon Beyond</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+<header class="topbar" id="siteHeader">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html" aria-label="Ceylon Beyond home"><img src="assets/images/ceylon-beyond-logo.webp" alt="Ceylon Beyond" width="1536" height="1024"></a>
+    <button class="menu" type="button" aria-label="Open navigation" aria-controls="primaryNav" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="primaryNav" aria-label="Primary navigation">
+      <a href="index.html">Home</a><a href="destinations.html">Destinations</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="about.html">Our story</a><a href="contact.html">Contact</a><a href="account.html" class="active" aria-current="page">My account</a><a class="nav-cta" href="journey-builder.html"><span>Plan your journey</span><i aria-hidden="true">↗</i></a>
+    </nav>
+  </div>
+</header>
+<main class="account-shell">
+  <section class="account-card">
+    <div class="account-heading"><div class="eyebrow">CEYLON BEYOND / GUEST SPACE</div><h1>Welcome to your travel space.</h1><p>Save journeys, review quotations and keep your booking details together.</p></div>
+    <div class="account-tabs" role="tablist" aria-label="Account access">
+      <button type="button" role="tab" id="tab-signin" aria-controls="panel-signin" aria-selected="true">Sign in</button>
+      <button type="button" role="tab" id="tab-register" aria-controls="panel-register" aria-selected="false">Create account</button>
+      <button type="button" role="tab" id="tab-verify" aria-controls="panel-verify" aria-selected="false">Verify email</button>
+    </div>
+    <section class="account-panel" id="panel-signin" role="tabpanel" aria-labelledby="tab-signin">
+      <form class="account-form" id="signInForm">
+        <label>Email address<input type="email" name="email" autocomplete="email" required></label>
+        <label>Password<input type="password" name="password" autocomplete="current-password" required></label>
+        <button class="btn" type="submit">Sign in</button>
+        <p class="account-status" id="signInStatus" role="status"></p>
+      </form>
+    </section>
+    <section class="account-panel" id="panel-register" role="tabpanel" aria-labelledby="tab-register" hidden>
+      <form class="account-form" id="registerForm">
+        <label>Full name<input name="name" autocomplete="name" maxlength="100" required></label>
+        <label>Email address<input type="email" name="email" autocomplete="email" maxlength="150" required></label>
+        <label>Phone / WhatsApp<input type="tel" name="phone" autocomplete="tel" maxlength="40"></label>
+        <label>Create password<input type="password" name="password" autocomplete="new-password" minlength="12" required></label>
+        <button class="btn" type="submit">Create account</button>
+        <p class="account-status" id="registerStatus" role="status"></p>
+      </form>
+    </section>
+    <section class="account-panel" id="panel-verify" role="tabpanel" aria-labelledby="tab-verify" hidden>
+      <form class="account-form" id="verifyForm">
+        <label>Email address<input type="email" name="email" autocomplete="email" required></label>
+        <label>Verification code<input inputmode="numeric" pattern="[0-9]{6}" name="code" maxlength="6" placeholder="6-digit code" required></label>
+        <button class="btn" type="submit">Verify email</button>
+        <p class="account-status" id="verifyStatus" role="status"></p>
+      </form>
+    </section>
+    <p class="account-note">Customer account access is not activated yet. The registration, email verification and sign-in service must be connected to the secured server before real customer accounts can be created. Please contact <a href="mailto:info@ceylonbeyond.com">info@ceylonbeyond.com</a> for assistance meanwhile.</p>
+  </section>
+</main>
+<script src="assets/js/config.js"></script><script src="assets/js/app.js" defer></script>
+<script>
+(()=>{const tabs=[...document.querySelectorAll('.account-tabs [role="tab"]')];tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>{const active=x===t;x.setAttribute('aria-selected',String(active));document.getElementById(x.getAttribute('aria-controls')).hidden=!active;});}));['signInForm','registerForm','verifyForm'].forEach(id=>document.getElementById(id).addEventListener('submit',e=>{e.preventDefault();const status=document.getElementById(id.replace('Form','Status'));if(status)status.textContent='Customer account service is not connected yet. Your details have not been submitted.';}));})();
+</script>
+</body></html>

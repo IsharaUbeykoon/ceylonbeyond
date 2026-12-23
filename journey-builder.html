@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Build a tailor-made Sri Lanka itinerary with Ceylon Beyond."><title>Build your journey | Ceylon Beyond</title><link rel="stylesheet" href="assets/css/main.css"></head><body>
+<header class="topbar" id="siteHeader">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="index.html" aria-label="Ceylon Beyond home">
+      <img src="assets/images/ceylon-beyond-logo.webp" alt="Ceylon Beyond" width="1536" height="1024">
+    </a>
+    <button class="menu" type="button" aria-label="Open navigation" aria-controls="primaryNav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="primaryNav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="destinations.html">Destinations</a>
+      <a href="experiences.html">Experiences</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="about.html">Our story</a>
+      <a href="contact.html">Contact</a>
+      <a href="account.html">My account</a>
+      <a class="nav-cta" href="journey-builder.html"><span>Plan your journey</span><i aria-hidden="true">↗</i></a>
+    </nav>
+  </div>
+</header>
+<main class="wrap"><section class="page-head"><div class="eyebrow">YOUR JOURNEY, YOUR WAY</div><h1>Build a journey around you.</h1><p>Sketch a multi-day route. Our team will review it, refine the details and prepare a personalised quotation.</p></section>
+<section class="section" style="padding-top:8px"><form id="builderForm" class="form-card"><div class="form-grid">
+<div class="field"><label for="bName">Your name *</label><input id="bName" name="name" required maxlength="100"></div><div class="field"><label for="bEmail">Email *</label><input id="bEmail" name="email" type="email" required maxlength="150"></div>
+<div class="field"><label for="bPhone">WhatsApp / phone</label><input id="bPhone" name="phone" type="tel" maxlength="40"></div><div class="field"><label for="bStart">Arrival date</label><input id="bStart" name="arrivalDate" type="date"></div>
+<div class="field"><label for="bDays">Number of days</label><select id="bDays"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>12</option><option>14</option></select></div><div class="field"><label for="bTravellers">Travellers</label><select id="bTravellers" name="travellers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6+</option></select></div>
+<div class="field full"><label>Daily route ideas</label><div id="dayRows" class="day-rows"></div><button type="button" class="btn btn-secondary" id="addDay">Add another day +</button></div>
+<div class="field"><label for="bStay">Accommodation request</label><select id="bStay" name="accommodation"><option>Not sure yet</option><option>Budget stays</option><option>Comfort hotels</option><option>Boutique / luxury</option><option>Family-friendly</option></select></div><div class="field"><label for="bTransport">Transport request</label><select id="bTransport" name="transport"><option>Private vehicle with driver</option><option>Self-drive</option><option>Public transport</option><option>Not sure yet</option></select></div>
+<div class="field full"><label for="bNotes">Travel style, interests and other requests</label><textarea id="bNotes" name="message" maxlength="3000" placeholder="Tell us about your preferred pace, interests, accommodation needs or special requests."></textarea></div>
+<div class="field" style="display:none"><label>Leave empty<input name="website" tabindex="-1" autocomplete="off"></label></div><div class="field full"><button class="btn" type="submit">Send my journey plan ↗</button><div id="builderStatus" class="status" role="status" aria-live="polite">Your request will be sent to both Ceylon Beyond enquiry inboxes.</div></div>
+</div></form></section></main><footer class="footer"><div class="wrap footer-inner"><a href="index.html"><img src="assets/images/ceylon-beyond-logo.webp" alt="Ceylon Beyond"></a><div class="footer-links"><a href="destinations.html">Destinations</a><a href="experiences.html">Experiences</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="reviews.html">Guest stories</a></div><small class="muted">© <span id="year"></span> Ceylon Beyond</small></div></footer>
+<script src="assets/js/config.js"></script><script src="assets/js/builder.js"></script><script src="assets/js/app.js" defer></script></body></html>
